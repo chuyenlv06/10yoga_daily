@@ -1,0 +1,380 @@
+================================================================================
+EASY DAILY YOGA — NOI DUNG STORE LISTING + PRIVACY POLICY
+Soan cho ban phat hanh dau tien (versionCode 1 / versionName 1.0)
+Package: com.coolbean.dailypractice
+================================================================================
+
+HUONG DAN DUNG FILE NAY
+- PHAN 1: dan vao Google Play Console > Grow > Store presence > Main store listing.
+- PHAN 2: tao 1 bai dang Blogspot moi, dan nguyen HTML vao che do "HTML view",
+  publish, roi lay URL bai viet do.
+- PHAN 3: dan URL Blogspot vao 2 cho:
+    (a) Play Console > Policy > App content > Privacy policy
+    (b) app/src/main/res/values/strings.xml, string "privacy_policy_url"
+  HAI CHO PHAI GIONG NHAU. Google co doi chieu.
+- PHAN 4: bang tra loi cho cac to khai bat buoc trong Play Console.
+
+LUU Y: doi ten "Cool Bean" trong PHAN 2 thanh ten nha phat hanh that cua ban
+neu khac, va doi email lien he thanh email ban thuc su doc duoc.
+
+
+================================================================================
+PHAN 1 — STORE LISTING
+================================================================================
+
+--------------------------------------------------------------------------------
+1.1 APP NAME (toi da 30 ky tu)
+--------------------------------------------------------------------------------
+Easy Daily Yoga
+
+(28 ky tu — hop le)
+
+
+--------------------------------------------------------------------------------
+1.2 SHORT DESCRIPTION (toi da 80 ky tu)
+--------------------------------------------------------------------------------
+Ten beginner yoga poses with a guided timer. No account, no pressure.
+
+(70 ky tu — hop le)
+
+Phuong an thay the neu muon nhan manh "moi ngay":
+A short daily yoga routine for beginners, with a timer that leads the way.
+(75 ky tu)
+
+
+--------------------------------------------------------------------------------
+1.3 FULL DESCRIPTION (toi da 4000 ky tu)
+--------------------------------------------------------------------------------
+Easy Daily Yoga is a small, calm app for people who want to start yoga and
+actually keep going.
+
+Ten beginner-friendly poses. One guided practice. That is the whole app.
+
+BUILT FOR BEGINNERS
+Every pose comes with a plain-language guide: what the pose is for, four to five
+numbered steps to get into it, and a note on how to make it easier or when to
+back off. No jargon you have to look up first. Sanskrit names are shown
+alongside the English ones so the words start to feel familiar.
+
+TWO WAYS TO PRACTISE
+- Browse the pose list and read any pose at your own pace. Each one has its own
+  timer if you want to hold it properly.
+- Or run the daily practice and let the app lead you: it counts down each pose,
+  gives you twenty seconds of rest, shows you what is coming next, and tells you
+  when you are done.
+
+CHOOSE YOUR OWN LENGTH
+Pick how long you hold each pose: easy, medium or hard. The choice sticks, so
+tomorrow's practice starts exactly where you left it. A full session takes only
+a few minutes.
+
+PRACTICE TIPS
+Twelve short tips on breathing, consistency, warming up and staying safe, for
+the days when the practice needs a nudge.
+
+DESIGNED TO STAY OUT OF THE WAY
+- Works fully offline. No internet needed to practise.
+- No account, no sign-up, no email.
+- The screen stays awake while the timer runs, so nothing goes dark halfway
+  through a pose.
+- The timer pauses when you leave the app and picks up where it stopped when you
+  come back.
+- Light and dark themes, both readable.
+- Small download.
+
+A NOTE ON SAFETY
+This app offers general fitness guidance only. It is not medical advice. Move
+slowly, stop if anything hurts, and talk to a doctor before starting a new
+routine, especially if you are pregnant, recovering from an injury or managing a
+health condition.
+
+Easy Daily Yoga is free and supported by ads.
+
+
+--------------------------------------------------------------------------------
+1.4 TAI SAN DO HOA CAN CHUAN BI
+--------------------------------------------------------------------------------
+[x] App icon        512 x 512 px, PNG 32-bit, khong trong suot
+                    -> DA CO: store/icon-512.png
+                       (RGBA nhung alpha dac hoan toan, khong bo goc san —
+                        Play tu bo goc va do bong)
+
+[x] Feature graphic 1024 x 500 px, PNG, khong co kenh alpha
+                    -> DA CO: store/feature-graphic-1024x500.png
+                       (noi dung nam trong x 133..920, y 155..345 nen an toan
+                        neu Play co crop)
+
+Hai file tren sinh bang:  python tools/make_store_graphics.py
+Doi chu / mau thi sua TITLE, TAGLINE, bang mau o dau file do roi chay lai.
+
+[x] Phone screenshots   DA CO 5 tam: store/screenshots/01.png .. 05.png
+                        1242x2208 (dung ty le 9:16 Play yeu cau)
+                        Chup tren may that Redmi Note 13 Pro+ (Android 16),
+                        luc may OFFLINE nen khong dinh quang cao test.
+                        Thu tu da sap theo do quan trong, up len Play y nguyen:
+                          01 Home        "Start your practice in one tap"
+                          02 Pose list   "Ten beginner-friendly poses"
+                          03 Pose detail "Plain-language steps, no jargon"
+                          04 Buoi tap    "A guided timer leads the way"
+                          05 Man nghi    "Rest, then see what comes next"
+
+[ ] Tablet screenshots  KHONG bat buoc, nhung thieu thi app bi danh dau
+                        "not designed for tablets" tren Play tablet
+
+Anh goc chua cat nam o store/screenshots-raw/. Muon doi dong chu chu thich hoac
+ghep lai thi sua SHOTS trong tools/make_store_screenshots.py roi chay:
+    python tools/make_store_screenshots.py
+
+QUAN TRONG khi chup bo sung: TAT wifi va data truoc khi chup. Con mang thi banner
+AdMob se nap quang cao test co chu "Test Ad" — Play khong nhan screenshot nhu vay.
+
+
+--------------------------------------------------------------------------------
+1.5 PHAN LOAI
+--------------------------------------------------------------------------------
+App category:  Health & Fitness
+Tags:          Yoga, Workout, Fitness (chon toi da 5)
+Contact email: <email that cua ban>
+Website:       <de trong, hoac dan URL Blogspot privacy policy>
+
+
+================================================================================
+PHAN 2 — PRIVACY POLICY (dan vao Blogspot, che do HTML)
+================================================================================
+
+Tieu de bai dang de xuat:  Easy Daily Yoga — Privacy Policy
+
+NOI DUNG (copy tu dong <h2> dau tien den het):
+
+<h2>Privacy Policy for Easy Daily Yoga</h2>
+
+<p><strong>Last updated:</strong> 17 August 2026</p>
+
+<p>This privacy policy explains what information the Easy Daily Yoga mobile
+application ("the app", package name <em>com.coolbean.dailypractice</em>)
+collects, why, and what choices you have. It applies to the app only.</p>
+
+<h3>Summary</h3>
+
+<p>The app has no user accounts and no server of its own. We do not ask for your
+name, email address, phone number or any other personal detail, and we never
+receive your practice data. The only data leaving your device is the data that
+Google's advertising service needs in order to show ads.</p>
+
+<h3>Information stored on your device</h3>
+
+<p>The app saves your practice-length setting (easy, medium or hard) in local
+storage on your device. This setting never leaves your phone and is deleted when
+you uninstall the app. The pose descriptions, images and tips are bundled inside
+the app itself, so the app works with no internet connection.</p>
+
+<h3>Information collected by advertising</h3>
+
+<p>The app is free and is supported by advertising provided by Google AdMob, a
+service of Google LLC. To serve and measure ads, Google may collect and process:</p>
+
+<ul>
+<li>your device's advertising identifier (Android Advertising ID);</li>
+<li>your approximate location, derived from your IP address;</li>
+<li>device and app information such as device model, operating system version,
+    language, and the app you are using;</li>
+<li>information about ads shown to you, such as which ads were displayed and
+    whether they were clicked.</li>
+</ul>
+
+<p>This information is used to show ads, to limit how often the same ad is
+repeated, to measure ad performance, and to detect fraud and abuse. Depending on
+your consent choice, it may also be used to show you personalised ads.</p>
+
+<p>Google's handling of this data is described in Google's own privacy policy:
+<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.
+How Google uses data from apps that use its services is described here:
+<a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>.</p>
+
+<h3>Your choices about advertising</h3>
+
+<p>If you are in the European Economic Area, the United Kingdom or Switzerland,
+the app asks for your consent before any ad is requested, using Google's User
+Messaging Platform. You can change your choice at any time in the app under
+<em>Settings &rarr; Privacy options</em>.</p>
+
+<p>On any device, you can limit ad tracking or reset your advertising identifier
+in the Android system settings, usually under <em>Settings &rarr; Google &rarr;
+Ads</em>.</p>
+
+<h3>Data we do not collect</h3>
+
+<p>The app does not collect or transmit your name, email address, phone number,
+contacts, photos, files, precise GPS location, health records or practice
+history. The app has no analytics or crash-reporting service of its own.</p>
+
+<h3>Children</h3>
+
+<p>The app is not directed at children under 13. We do not knowingly collect
+personal information from children. If you believe a child has provided personal
+information through the app, please contact us and we will act on it.</p>
+
+<h3>Data retention and deletion</h3>
+
+<p>Settings stored by the app live only on your device and are removed when you
+uninstall the app. Because we operate no server and hold no account, there is no
+account for us to delete. Data held by Google in connection with advertising is
+retained according to Google's own policies, linked above.</p>
+
+<h3>Health disclaimer</h3>
+
+<p>Easy Daily Yoga provides general fitness guidance only and is not medical
+advice, diagnosis or treatment. Consult a qualified professional before starting
+a new exercise routine.</p>
+
+<h3>Changes to this policy</h3>
+
+<p>If this policy changes, the updated version will be posted on this page with a
+new "last updated" date.</p>
+
+<h3>Contact</h3>
+
+<p>Questions about this policy: <a href="mailto:EMAIL_CUA_BAN">EMAIL_CUA_BAN</a></p>
+
+--- HET NOI DUNG PRIVACY POLICY ---
+
+TRUOC KHI PUBLISH, SUA 2 CHO:
+  1. EMAIL_CUA_BAN  -> email that (xuat hien 2 lan o dong cuoi)
+  2. "17 August 2026" -> ngay ban thuc su dang bai
+
+SAU KHI PUBLISH BLOGSPOT:
+  1. Tat phan Comments cua bai (Settings > Posts, comments and sharing) —
+     Google khong thich privacy policy co binh luan lan xen.
+  2. Kiem tra bai MO DUOC O CHE DO AN DANH (khong can dang nhap). Neu blog dat
+     che do rieng tu, Play se tu choi.
+  3. Copy URL bai viet, dan vao ca Play Console lan strings.xml.
+
+
+================================================================================
+PHAN 3 — CAC TO KHAI BAT BUOC TRONG PLAY CONSOLE
+================================================================================
+
+Play Console > Policy > App content. Tra loi nhu sau:
+
+--------------------------------------------------------------------------------
+3.1 PRIVACY POLICY
+--------------------------------------------------------------------------------
+URL: <URL bai Blogspot o PHAN 2>
+
+--------------------------------------------------------------------------------
+3.2 APP ACCESS
+--------------------------------------------------------------------------------
+Chon: "All functionality is available without special access"
+(app khong co dang nhap, khong co man hinh khoa)
+
+--------------------------------------------------------------------------------
+3.3 ADS
+--------------------------------------------------------------------------------
+Chon: "Yes, my app contains ads"
+(BAT BUOC — app co AdMob banner + interstitial)
+
+--------------------------------------------------------------------------------
+3.4 CONTENT RATING (bang cau hoi IARC)
+--------------------------------------------------------------------------------
+Category:                    Reference, News, or Educational
+Violence / Sexuality / Language / Controlled substance / ...  : No cho tat ca
+Does the app share user location?              No
+Does the app allow users to interact?          No
+Does the app share personal information?       No
+Does the app contain ads?                      YES
+Does the app allow purchase of digital goods?  No
+=> Ket qua mong doi: Everyone / PEGI 3
+
+--------------------------------------------------------------------------------
+3.5 TARGET AUDIENCE AND CONTENT
+--------------------------------------------------------------------------------
+Target age group: chon 18 va tren (hoac 13-17 + 18+)
+  -> KHONG chon nhom duoi 13. Chon nhom duoi 13 se keo app vao
+     Families Policy, luc do quang cao bi rang buoc rat nang va phai
+     dung ad network duoc chung nhan. Khong dang.
+"Could your app appeal to children?"  No
+Store presence / Google Play for Families: khong tham gia
+
+--------------------------------------------------------------------------------
+3.6 DATA SAFETY  (phan de sai nhat — doc ky)
+--------------------------------------------------------------------------------
+Does your app collect or share any of the required user data types?
+=> YES
+
+Is all of the user data collected by your app encrypted in transit?
+=> Yes (AdMob dung HTTPS)
+
+Do you provide a way for users to request that their data is deleted?
+=> No (app khong co tai khoan, khong luu du lieu tren server)
+
+KHAI 1 MUC DU LIEU DUY NHAT:
+
+  Data type:  Device or other IDs  >  Device or other IDs
+    Collected:  Yes
+    Shared:     Yes
+    Processed ephemerally:  No
+    Required or optional:   Required  (hoac Optional neu muon phan anh dung
+                            co che consent EEA — chon Required cho don gian
+                            va an toan)
+    Purposes:   Advertising or marketing
+                Fraud prevention, security, and compliance
+
+KHONG khai cac muc sau (app khong dung):
+  - Location (app khong xin quyen vi tri; IP-based location cua AdMob
+    KHONG phai khai o day theo huong dan cua Google)
+  - Personal info, Financial info, Health and fitness, Messages, Photos,
+    Audio, Files, Calendar, Contacts, App activity, Web browsing,
+    App info and performance
+
+Vi sao co "Device or other IDs": AdMob SDK tu them quyen
+com.google.android.gms.permission.AD_ID vao manifest. Play doi chieu quyen nay
+voi to khai Data safety — khai thieu la bi tu choi.
+
+--------------------------------------------------------------------------------
+3.7 GOVERNMENT APPS / FINANCIAL FEATURES / HEALTH APPS
+--------------------------------------------------------------------------------
+Government app:      No
+Financial features:  None of these
+Health apps:         KHONG phai health app theo dinh nghia cua Play
+                     (khong phai medical device, khong theo doi chi so suc khoe,
+                      khong nghien cuu lam sang). Neu Console co hoi, chon
+                      "None of these" va dua vao health_disclaimer da co san
+                      trong app.
+
+--------------------------------------------------------------------------------
+3.8 ADVERTISING ID
+--------------------------------------------------------------------------------
+"Does your app use advertising ID?"  => YES
+Purpose: Advertising or marketing + Analytics
+
+
+================================================================================
+PHAN 4 — TU KHOA / ASO (tham khao, khong dan truc tiep vao dau)
+================================================================================
+Play khong co o "keywords" rieng — tu khoa duoc lay tu App name, Short
+description va Full description. Cac tu da duoc cai san trong noi dung tren:
+
+yoga, daily yoga, beginner yoga, yoga poses, yoga for beginners, stretching,
+flexibility, guided practice, yoga timer, morning yoga, offline yoga,
+short workout, mobility, posture
+
+Neu muon day manh mot tu khoa nao, them no vao Short description — dong nay co
+trong so cao nhat.
+
+
+================================================================================
+PHAN 5 — CHECKLIST TRUOC KHI BAM PUBLISH
+================================================================================
+[ ] keystore.properties da tao, bundleRelease ra AAB CO KY
+[ ] Da luu backup keystore o noi an toan (mat khoa = khong bao gio update duoc app)
+[ ] AdMob ID that da thay vao strings.xml (3 chuoi), da xoa comment TODO
+[ ] privacy_policy_url trong strings.xml = URL Blogspot that
+[ ] play_more_apps trong strings.xml tro dung tai khoan nha phat hanh cua ban
+[ ] versionCode = 1, versionName = "1.0"
+[ ] Da cai ban release CO KY len may that, di het cac luong, quang cao THAT hien duoc
+[x] Icon 512 va feature graphic 1024x500 (da co trong thu muc store/)
+[x] 5 screenshot dien thoai (store/screenshots/)
+[ ] Privacy policy Blogspot mo duoc o che do an danh
+[ ] Data safety da khai Device or other IDs
+[ ] Content rating da hoan tat
+[ ] Da upload len Internal testing va chay thu it nhat 1 lan truoc khi len Production

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bang mau cua giao dien nam trong ui/theme/Color.kt (Material 3).
+         O day chi giu mau cho icon launcher thich ung. -->
+    <color name="ic_launcher_background">#2F6B5C</color>
+</resources>

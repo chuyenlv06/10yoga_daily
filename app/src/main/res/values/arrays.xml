@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="list_tips_title">
+        <item>Keep a three-line practice log</item>
+        <item>Draw the pose, don\'t just read it</item>
+        <item>Give your practice a fixed corner</item>
+        <item>Decide the plan before you unroll the mat</item>
+        <item>Get a mat that doesn\'t slide</item>
+        <item>End every practice with stillness</item>
+        <item>Build a small shelf of references</item>
+        <item>Learn a handful of Sanskrit names</item>
+        <item>Take two-minute breathing breaks</item>
+        <item>Stop chasing the full expression</item>
+        <item>Protect your bedtime, not just your morning</item>
+        <item>Talk to yourself like a good teacher</item>
+    </string-array>
+
+    <string-array name="list_tips_detail">
+        <item>Right after you finish, write down three things: which poses you did, where your body felt tight, and one thing you want to try next time. Three lines is the point — a log you can finish in thirty seconds is a log you will actually keep. After a month, read it back. Progress in yoga is slow enough that you rarely notice it day to day, but obvious when you see it written down.</item>
+        <item>Sketch a stick figure of any pose you are learning and mark the two or three cues that matter: where the weight goes, which way a hip turns, what should stay long. The drawing does not need to be good. The act of deciding what to draw forces you to work out what actually holds the pose together, and that is what you remember later.</item>
+        <item>Pick one spot at home and always practise there, even if it is barely wider than your mat. Leave your props stacked in that corner so starting costs you nothing but unrolling the mat. Over time the place itself becomes a cue: you step into that corner and your attention arrives with you.</item>
+        <item>Know before you begin how long you have, which part of the body you are working on, and how the session ends. Ten minutes with a plan beats thirty minutes of wandering between poses. Write the sequence on a sticky note if it helps — deciding while you are already warm tends to mean doing whatever is easiest.</item>
+        <item>Grip is not a luxury. A mat that lets your hands creep forward in Downward Dog quietly changes every standing pose, and you end up bracing where you should be relaxing. Borrow a friend\'s mat once and feel the difference before you buy: it is the one piece of equipment worth spending on early.</item>
+        <item>Finish with a few minutes lying still, even when you are short on time. This is when the nervous system catches up with the work you just did, and skipping it is a large part of why some people leave a practice feeling wired rather than settled. Set a timer for three minutes so you are not checking the clock.</item>
+        <item>A handful of good references beats an endless feed of clips. Two practical manuals, one plain-language anatomy book, and something on the philosophy behind the practice will carry you for years. Add slowly, and re-read rather than collect — a book you have read three times is worth more than ten you have skimmed.</item>
+        <item>You do not need the whole language, but knowing that \"asana\" is a posture, \"prana\" is breath or life force, and \"tadasana\" is a mountain-steady standing pose makes classes and books far easier to follow. Sanskrit is pronounced consistently, so once you learn the sounds you can read any name aloud without guessing.</item>
+        <item>Breathing is the fastest tool you have for settling down, and it does not need a mat. Once or twice a day, stop for two minutes and simply count your breaths, letting each out-breath be a little longer than the in-breath. Put a reminder somewhere you will see it — the corner of a monitor, the kettle, the bathroom mirror.</item>
+        <item>Half of a pose done well teaches you more than the full shape held badly. Bend the knees, use the block, keep the hand on the shin. The point of a posture is the quality of what you feel inside it, not the outline someone would see from across the room.</item>
+        <item>The early practice you keep imagining will not happen until the night before changes. Move your bedtime back in small steps over a few weeks rather than trying to fix it in one heroic night, and let the morning sort itself out afterwards. Sleep is the part of the routine everyone skips and everyone needs.</item>
+        <item>Notice the voice that says you are too stiff, too old, or too late to start. A good teacher would not talk to you that way, and it is not useful information — it is just noise repeating itself. Answer it the way you would answer a nervous beginner: you showed up, that is the hard part, now take the next breath.</item>
+    </string-array>
+
+</resources>

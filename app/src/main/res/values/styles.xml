@@ -1,0 +1,9 @@
+<resources>
+
+    <!-- Theme cua Activity: mau sac thuc te do Material 3 trong Compose quyet dinh,
+         o day chi can nen trong suot cho edge-to-edge. -->
+    <style name="Theme.EasyDailyYoga" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+
+</resources>

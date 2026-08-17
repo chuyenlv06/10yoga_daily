@@ -1,0 +1,98 @@
+<resources>
+    <string name="app_name">Easy Daily Yoga</string>
+
+    <!-- Quang cao. TODO(release): thay bang AdMob ID that truoc khi phat hanh;
+         hien tai la ID TEST cong khai cua Google. -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="yoga_poses_banner" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="yoga_poses_interstitial" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <!-- TODO(release): doi sang trang nha phat hanh that tren Google Play. -->
+    <string name="play_more_apps" translatable="false">https://play.google.com/store/apps/developer?id=Cool+Bean</string>
+    <!-- TODO(release): thay bang URL trang privacy policy that (Blogspot).
+         URL nay phai trung voi URL khai trong Play Console. -->
+    <string name="privacy_policy_url" translatable="false">https://easydailyyoga-privacy.blogspot.com/</string>
+
+    <!-- Dieu huong -->
+    <string name="tab_home">Home</string>
+    <string name="tab_poses">Poses</string>
+    <string name="tab_tips">Tips</string>
+    <string name="tab_settings">Settings</string>
+    <string name="back">Back</string>
+
+    <!-- Man hinh chinh -->
+    <string name="home_greeting">Take a breath</string>
+    <string name="home_subtitle">A short practice is better than none.</string>
+    <string name="session_card_title">Today\'s practice</string>
+    <string name="start_session">Start</string>
+    <string name="stat_poses">poses</string>
+    <string name="stat_hold">per pose</string>
+    <string name="seconds_short">%1$ds</string>
+    <string name="shortcut_poses">Pose guide</string>
+    <string name="shortcut_poses_subtitle">Learn each pose step by step</string>
+    <string name="shortcut_tips">Practice tips</string>
+    <string name="shortcut_tips_subtitle">Small habits that stick</string>
+    <string name="health_disclaimer">This app offers general fitness guidance only. Stop if you feel pain, and check with a doctor before starting a new routine.</string>
+
+    <!-- Huong dan tu the -->
+    <string name="poses_title">Pose guide</string>
+    <string name="poses_subtitle">Ten beginner poses, one at a time.</string>
+    <string name="pose_detail_title">Pose</string>
+    <string name="start_pose_timer">Start timer</string>
+    <string name="done">Done</string>
+    <string name="timer_hold">hold</string>
+    <string name="timer_rest">rest</string>
+
+    <!-- Buoi tap -->
+    <string name="pose_counter">Pose %1$d of %2$d</string>
+    <string name="rest_title">Rest</string>
+    <string name="next_pose">Up next</string>
+    <string name="skip_rest">Skip rest</string>
+    <string name="session_done_title">Practice complete</string>
+    <string name="back_home">Back to home</string>
+    <string name="quit_session_title">Leave this practice?</string>
+    <string name="quit_session_message">Your progress in this session will not be saved.</string>
+    <string name="keep_going">Keep going</string>
+    <string name="quit">Quit</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Meo tap -->
+    <string name="tips_title">Practice tips</string>
+    <string name="tips_subtitle">Ideas to keep your practice going.</string>
+
+    <!-- Cai dat -->
+    <string name="settings_title">Settings</string>
+    <string name="setting_difficulty">Practice length</string>
+    <string name="setting_about">About this app</string>
+    <string name="setting_about_subtitle">What this app is for</string>
+    <string name="setting_rate">Rate this app</string>
+    <string name="setting_rate_subtitle">Leave a review on Google Play</string>
+    <string name="setting_share">Share</string>
+    <string name="setting_share_subtitle">Tell a friend about the app</string>
+    <string name="setting_more_apps">More apps</string>
+    <string name="setting_more_apps_subtitle">Other apps from us</string>
+    <string name="setting_privacy_policy">Privacy policy</string>
+    <string name="setting_privacy_policy_subtitle">How this app handles your data</string>
+    <string name="setting_privacy_options">Privacy options</string>
+    <string name="setting_privacy_options_subtitle">Change your ad consent choices</string>
+    <string name="difficulty_explainer">Choose how long you hold each pose. Rest between poses is always 20 seconds.</string>
+    <string name="difficulty_saved">Saved</string>
+    <string name="save">Save</string>
+    <string name="easy">Easy</string>
+    <string name="medium">Medium</string>
+    <string name="hard">Hard</string>
+
+    <string name="quit_app_title">Leave the app?</string>
+    <string name="quit_app_message">See you at your next practice.</string>
+
+    <string name="about_body">Yoga brings together movement, breathing and attention. A regular practice can improve mobility, balance and posture, and many people find it a calm way to end a busy day.\n\nThis app walks you through ten beginner-friendly poses: read the guide for each pose at your own pace, or run the daily practice and let the timer lead you from one pose to the next.</string>
+
+    <plurals name="seconds_hold">
+        <item quantity="one">Hold for %1$d second</item>
+        <item quantity="other">Hold for %1$d seconds</item>
+    </plurals>
+    <plurals name="session_done_message">
+        <item quantity="one">You finished the pose for today. Well done.</item>
+        <item quantity="other">You finished all %1$d poses today. Well done.</item>
+    </plurals>
+
+</resources>
