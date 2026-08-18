@@ -15,3 +15,6 @@
 .kotlin/
 keystore.properties
 __pycache__/
+
+# So chuan bi phat hanh - chua mat khau keystore
+CHUAN_BI_UP_APP.txt
