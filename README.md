@@ -10,16 +10,24 @@ buổi tập hằng ngày và để đồng hồ dẫn từ tư thế này sang 
 | Thành phần | Phiên bản |
 |---|---|
 | JDK | 21 (JBR đi kèm Android Studio) |
-| Gradle | 9.6.1 (dùng wrapper trong repo) |
+| Gradle | 9.7.0 (dùng wrapper trong repo, không cần cài sẵn) |
 | AGP | 9.3.1 |
-| minSdk / targetSdk / compileSdk | 24 / 36 / 37 |
+| minSdk / targetSdk / compileSdk | 24 / 37 / 37 |
 
 ## Build
 
 ```bash
 ./gradlew assembleDebug     # APK gỡ lỗi
+./gradlew bundleRelease     # AAB phát hành — file nộp lên Play Console
 ./gradlew assembleRelease   # APK phát hành (bật R8 + rút gọn tài nguyên)
 ./gradlew lintDebug         # kiểm tra lint
+```
+
+Trên Windows dùng `gradlew.bat` thay cho `./gradlew`. Play Console chỉ nhận **AAB**
+cho app mới, nên bản nộp là `bundleRelease`, không phải `assembleRelease`:
+
+```
+app/build/outputs/bundle/release/app-release.aab
 ```
 
 Bản release chỉ được ký khi có `keystore.properties` ở thư mục gốc (file này **không**
